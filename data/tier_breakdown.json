@@ -1,0 +1,188 @@
+{
+  "repo": "peiqian-lowcost-node-log",
+  "provider": "赔钱机场",
+  "currency": "CNY",
+  "updated_at": "2026-12-25",
+  "protocols": [
+    "VLESS",
+    "Hysteria2"
+  ],
+  "rules": {
+    "daily_cap_ratio": 0.2,
+    "daily_cap_note": "单日可用流量上限为当前套餐总流量的 20%",
+    "low_multiplier_rate": 0.1,
+    "low_multiplier_node_count": 12,
+    "low_multiplier_primary_region": "US"
+  },
+  "historical_probe_snapshot": {
+    "recorded_at": "2026-10-17 18:39-18:48 CST",
+    "environment": "中国大陆家宽出口香港，单节点连测 3 次取最优",
+    "total_nodes": 83,
+    "reachable_nodes": 26,
+    "median_latency_ms": 154,
+    "median_speed_mb_s": 6.5,
+    "best_avg_speed_mb_s": 9.2,
+    "region_distribution": {
+      "US": 32,
+      "JP": 20,
+      "HK": 11,
+      "SG": 9,
+      "TW": 3,
+      "AU": 3,
+      "KR": 2,
+      "AE": 1,
+      "CH": 1,
+      "IN": 1
+    }
+  },
+  "monthly_tiers": [
+    {
+      "id": "cola-cap",
+      "name": "一瓶盖可乐",
+      "quota_gb": 100,
+      "daily_cap_gb": 20,
+      "device_limit": 10,
+      "prices": {
+        "monthly": 1.5,
+        "semiannual": 9,
+        "annual": 18,
+        "biennial": 36,
+        "triennial": 54
+      },
+      "gb_per_cny_monthly": 66.67,
+      "fit_profile": "轻量日常与首次探路，成本最低"
+    },
+    {
+      "id": "cola-medium",
+      "name": "中瓶可乐",
+      "quota_gb": 500,
+      "daily_cap_gb": 100,
+      "device_limit": 15,
+      "prices": {
+        "monthly": 2.99,
+        "semiannual": 17.99,
+        "annual": 34.99,
+        "biennial": 68.99,
+        "triennial": 99.99
+      },
+      "gb_per_cny_monthly": 167.22,
+      "fit_profile": "稳定月用主力，日均消耗 15G 以内"
+    },
+    {
+      "id": "cola-large",
+      "name": "大瓶可乐",
+      "quota_gb": 1000,
+      "daily_cap_gb": 200,
+      "device_limit": 20,
+      "prices": {
+        "monthly": 5.99,
+        "semiannual": 34.99,
+        "annual": 68.99,
+        "biennial": 133.99,
+        "triennial": 199.99
+      },
+      "gb_per_cny_monthly": 166.94,
+      "fit_profile": "高频视频、开发同步与多设备共用"
+    },
+    {
+      "id": "cola-xl",
+      "name": "超大瓶可乐",
+      "quota_gb": 5000,
+      "daily_cap_gb": 1000,
+      "device_limit": 30,
+      "prices": {
+        "monthly": 12.99,
+        "semiannual": 73.99,
+        "annual": 139.99,
+        "biennial": 265.99,
+        "triennial": 375.99
+      },
+      "gb_per_cny_monthly": 384.91,
+      "fit_profile": "大流量下载或多人共享，需规划单日峰值"
+    },
+    {
+      "id": "cola-bucket",
+      "name": "水桶可乐",
+      "quota_gb": 20000,
+      "daily_cap_gb": 4000,
+      "device_limit": 40,
+      "prices": {
+        "monthly": 39.99,
+        "semiannual": 225.99,
+        "annual": 429.99,
+        "biennial": 810,
+        "triennial": 1150.99
+      },
+      "gb_per_cny_monthly": 500.13,
+      "fit_profile": "极限带宽型月消耗，纸面单位流量成本最低"
+    },
+    {
+      "id": "enterprise",
+      "name": "企业套餐",
+      "quota_gb": 99999,
+      "daily_cap_gb": 19999.8,
+      "device_limit": 300,
+      "prices": {
+        "monthly": 280,
+        "semiannual": 1515,
+        "annual": 2888,
+        "biennial": 5488,
+        "triennial": 8088
+      },
+      "gb_per_cny_monthly": 357.14,
+      "fit_profile": "大团队或高并发终端集中接入"
+    }
+  ],
+  "onetime_packs": [
+    {
+      "id": "sip-once",
+      "name": "一会嗦一口",
+      "quota_gb": 1000,
+      "daily_cap_gb": 200,
+      "device_limit": 10,
+      "one_time_price": 18.9,
+      "gb_per_cny": 52.91,
+      "fit_profile": "跨月备用、间歇性联网，不浪费月底清零额度"
+    },
+    {
+      "id": "sip-medium",
+      "name": "一会嗦",
+      "quota_gb": 4000,
+      "daily_cap_gb": 800,
+      "device_limit": 20,
+      "one_time_price": 68.9,
+      "gb_per_cny": 58.06,
+      "fit_profile": "长期备用池，兼顾多台设备挂接"
+    },
+    {
+      "id": "big-gulp",
+      "name": "一大口",
+      "quota_gb": 6000,
+      "daily_cap_gb": 1200,
+      "device_limit": 30,
+      "one_time_price": 88.99,
+      "gb_per_cny": 67.42,
+      "fit_profile": "中大型跨季度流量储备"
+    },
+    {
+      "id": "supreme",
+      "name": "至尊订阅",
+      "quota_gb": 20000,
+      "daily_cap_gb": 4000,
+      "device_limit": 40,
+      "one_time_price": 228.8,
+      "gb_per_cny": 87.41,
+      "fit_profile": "超大额度长期消耗，无月结重置压力"
+    },
+    {
+      "id": "crown-99999",
+      "name": "顶级王冠 99999GB 流量订阅",
+      "quota_gb": 99999,
+      "daily_cap_gb": 19999.8,
+      "device_limit": 300,
+      "one_time_price": 688,
+      "gb_per_cny": 145.35,
+      "fit_profile": "超大规模不限时额度池与百台级终端"
+    }
+  ]
+}
